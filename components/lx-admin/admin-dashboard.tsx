@@ -131,7 +131,7 @@ export function LxAdminDashboard() {
 
         <div className="ml-auto flex items-center gap-2">
           <Button asChild size="sm" variant="outline" className="gap-1.5">
-            <Link href="https://lyrix-seven.vercel.app/docs" target="_blank" rel="noopener noreferrer">
+            <Link href="https://uselyrix.com/docs" target="_blank" rel="noopener noreferrer">
               <Book className="size-3.5" />
               <span className="hidden text-xs sm:inline">Docs</span>
             </Link>
